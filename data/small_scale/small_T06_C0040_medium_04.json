@@ -1,0 +1,1459 @@
+{
+  "instance_id": "small_T06_C0040_medium_04",
+  "metadata": {
+    "version": "2.0-paper-style",
+    "objective": "minimize_makespan",
+    "description": "Paper-style synthetic semiconductor tester batching instance with heterogeneous testers, multi-resource batching constraints, tester eligibility, power-delay processing times, and global pairwise incompatibility.",
+    "scale": "small",
+    "difficulty": "medium",
+    "num_testers": 6,
+    "num_chips": 40,
+    "replicate": 4,
+    "random_seed": 4471025627476506631,
+    "normal_processing_time_range": [
+      10,
+      20
+    ],
+    "aging_coefficient": 1.2257,
+    "aging_coefficient_range": [
+      1.0,
+      5.0
+    ],
+    "rated_power_range": [
+      0.0,
+      1.0
+    ],
+    "test_power_range": [
+      0.0,
+      1.0
+    ],
+    "loading_deterioration_rate_theta": 0.03,
+    "deterioration_rate_b": 0.05,
+    "eligibility_ratio_range": [
+      0.5,
+      0.8
+    ],
+    "incompatibility_density_raw_range": [
+      0.015,
+      0.025
+    ],
+    "incompatibility_density_scale_multiplier": 1.0,
+    "incompatibility_density_target": 0.024246,
+    "incompatibility_density_actual": 0.024359
+  },
+  "testers": [
+    {
+      "id": "T1",
+      "pin_capacity": 35,
+      "power_capacity": 22,
+      "socket_capacity": 6,
+      "setup_time": 2,
+      "test_power": 0.9701
+    },
+    {
+      "id": "T2",
+      "pin_capacity": 36,
+      "power_capacity": 26,
+      "socket_capacity": 4,
+      "setup_time": 3,
+      "test_power": 0.7257
+    },
+    {
+      "id": "T3",
+      "pin_capacity": 36,
+      "power_capacity": 32,
+      "socket_capacity": 4,
+      "setup_time": 2,
+      "test_power": 0.7071
+    },
+    {
+      "id": "T4",
+      "pin_capacity": 33,
+      "power_capacity": 23,
+      "socket_capacity": 6,
+      "setup_time": 2,
+      "test_power": 0.4683
+    },
+    {
+      "id": "T5",
+      "pin_capacity": 37,
+      "power_capacity": 25,
+      "socket_capacity": 5,
+      "setup_time": 3,
+      "test_power": 0.4443
+    },
+    {
+      "id": "T6",
+      "pin_capacity": 32,
+      "power_capacity": 32,
+      "socket_capacity": 4,
+      "setup_time": 3,
+      "test_power": 0.8545
+    }
+  ],
+  "chips": [
+    {
+      "id": "C0001",
+      "pin_requirement": 7,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T3": 15,
+        "T4": 20,
+        "T5": 15
+      },
+      "normal_processing_time": {
+        "T3": 15,
+        "T4": 20,
+        "T5": 15
+      },
+      "rated_power": {
+        "T3": 0.6878,
+        "T4": 0.3214,
+        "T5": 0.2731
+      },
+      "power_delay": {
+        "T3": 0.0,
+        "T4": 0.0,
+        "T5": 0.0
+      }
+    },
+    {
+      "id": "C0002",
+      "pin_requirement": 8,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 13,
+        "T4": 20,
+        "T5": 13,
+        "T6": 18
+      },
+      "normal_processing_time": {
+        "T2": 13,
+        "T4": 19,
+        "T5": 12,
+        "T6": 18
+      },
+      "rated_power": {
+        "T2": 0.4343,
+        "T4": 0.9369,
+        "T5": 0.5505,
+        "T6": 0.1542
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.5744,
+        "T5": 0.1302,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0003",
+      "pin_requirement": 7,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 16,
+        "T3": 16,
+        "T6": 19
+      },
+      "normal_processing_time": {
+        "T1": 16,
+        "T3": 16,
+        "T6": 19
+      },
+      "rated_power": {
+        "T1": 0.3132,
+        "T3": 0.175,
+        "T6": 0.4297
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0004",
+      "pin_requirement": 5,
+      "power_requirement": 2,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 15,
+        "T4": 20,
+        "T5": 18,
+        "T6": 18
+      },
+      "normal_processing_time": {
+        "T2": 15,
+        "T4": 19,
+        "T5": 18,
+        "T6": 18
+      },
+      "rated_power": {
+        "T2": 0.3161,
+        "T4": 0.7774,
+        "T5": 0.0568,
+        "T6": 0.7515
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.3789,
+        "T5": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0005",
+      "pin_requirement": 8,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 12,
+        "T4": 10,
+        "T6": 19
+      },
+      "normal_processing_time": {
+        "T2": 11,
+        "T4": 10,
+        "T6": 19
+      },
+      "rated_power": {
+        "T2": 0.954,
+        "T4": 0.4374,
+        "T6": 0.0662
+      },
+      "power_delay": {
+        "T2": 0.2798,
+        "T4": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0006",
+      "pin_requirement": 2,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 20,
+        "T3": 13,
+        "T4": 13,
+        "T5": 20
+      },
+      "normal_processing_time": {
+        "T1": 20,
+        "T3": 13,
+        "T4": 13,
+        "T5": 19
+      },
+      "rated_power": {
+        "T1": 0.3002,
+        "T3": 0.2923,
+        "T4": 0.3925,
+        "T5": 0.969
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0,
+        "T4": 0.0,
+        "T5": 0.6431
+      }
+    },
+    {
+      "id": "C0007",
+      "pin_requirement": 2,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 15,
+        "T2": 16,
+        "T5": 12,
+        "T6": 21
+      },
+      "normal_processing_time": {
+        "T1": 15,
+        "T2": 16,
+        "T5": 11,
+        "T6": 20
+      },
+      "rated_power": {
+        "T1": 0.813,
+        "T2": 0.5634,
+        "T5": 0.5682,
+        "T6": 0.9366
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T5": 0.1519,
+        "T6": 0.1006
+      }
+    },
+    {
+      "id": "C0008",
+      "pin_requirement": 8,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "processing_time": {
+        "T1": 21,
+        "T3": 18,
+        "T4": 15
+      },
+      "normal_processing_time": {
+        "T1": 20,
+        "T3": 17,
+        "T4": 14
+      },
+      "rated_power": {
+        "T1": 0.9778,
+        "T3": 0.8417,
+        "T4": 0.8144
+      },
+      "power_delay": {
+        "T1": 0.0094,
+        "T3": 0.165,
+        "T4": 0.4242
+      }
+    },
+    {
+      "id": "C0009",
+      "pin_requirement": 2,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T3": 16,
+        "T5": 18,
+        "T6": 16
+      },
+      "normal_processing_time": {
+        "T3": 16,
+        "T5": 18,
+        "T6": 16
+      },
+      "rated_power": {
+        "T3": 0.2612,
+        "T5": 0.3081,
+        "T6": 0.1104
+      },
+      "power_delay": {
+        "T3": 0.0,
+        "T5": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0010",
+      "pin_requirement": 5,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 20,
+        "T3": 15,
+        "T4": 11,
+        "T6": 19
+      },
+      "normal_processing_time": {
+        "T1": 20,
+        "T3": 15,
+        "T4": 11,
+        "T6": 18
+      },
+      "rated_power": {
+        "T1": 0.8067,
+        "T3": 0.4303,
+        "T4": 0.1808,
+        "T6": 0.9827
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0,
+        "T4": 0.0,
+        "T6": 0.1571
+      }
+    },
+    {
+      "id": "C0011",
+      "pin_requirement": 6,
+      "power_requirement": 6,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 16,
+        "T3": 17,
+        "T5": 14
+      },
+      "normal_processing_time": {
+        "T1": 16,
+        "T3": 17,
+        "T5": 13
+      },
+      "rated_power": {
+        "T1": 0.4421,
+        "T3": 0.2487,
+        "T5": 0.5203
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0,
+        "T5": 0.0932
+      }
+    },
+    {
+      "id": "C0012",
+      "pin_requirement": 4,
+      "power_requirement": 6,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 11,
+        "T4": 19,
+        "T6": 11
+      },
+      "normal_processing_time": {
+        "T2": 11,
+        "T4": 19,
+        "T6": 11
+      },
+      "rated_power": {
+        "T2": 0.6895,
+        "T4": 0.2444,
+        "T6": 0.7037
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0013",
+      "pin_requirement": 8,
+      "power_requirement": 6,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 20,
+        "T2": 10,
+        "T6": 14
+      },
+      "normal_processing_time": {
+        "T1": 20,
+        "T2": 10,
+        "T6": 14
+      },
+      "rated_power": {
+        "T1": 0.3576,
+        "T2": 0.0536,
+        "T6": 0.5014
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0014",
+      "pin_requirement": 5,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "processing_time": {
+        "T1": 18,
+        "T2": 17,
+        "T4": 13
+      },
+      "normal_processing_time": {
+        "T1": 18,
+        "T2": 17,
+        "T4": 13
+      },
+      "rated_power": {
+        "T1": 0.3947,
+        "T2": 0.1642,
+        "T4": 0.0392
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T4": 0.0
+      }
+    },
+    {
+      "id": "C0015",
+      "pin_requirement": 5,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 19,
+        "T3": 14,
+        "T6": 15
+      },
+      "normal_processing_time": {
+        "T1": 19,
+        "T3": 14,
+        "T6": 15
+      },
+      "rated_power": {
+        "T1": 0.9585,
+        "T3": 0.1956,
+        "T6": 0.48
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0016",
+      "pin_requirement": 8,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T1",
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 16,
+        "T3": 21,
+        "T5": 14,
+        "T6": 20
+      },
+      "normal_processing_time": {
+        "T1": 16,
+        "T3": 20,
+        "T5": 13,
+        "T6": 20
+      },
+      "rated_power": {
+        "T1": 0.6564,
+        "T3": 0.7573,
+        "T5": 0.9978,
+        "T6": 0.404
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T3": 0.0615,
+        "T5": 0.6784,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0017",
+      "pin_requirement": 2,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T2",
+        "T3",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 10,
+        "T3": 12,
+        "T6": 11
+      },
+      "normal_processing_time": {
+        "T2": 10,
+        "T3": 11,
+        "T6": 11
+      },
+      "rated_power": {
+        "T2": 0.2947,
+        "T3": 0.9486,
+        "T6": 0.4792
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T3": 0.296,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0018",
+      "pin_requirement": 7,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 12,
+        "T4": 20,
+        "T5": 19
+      },
+      "normal_processing_time": {
+        "T1": 12,
+        "T4": 20,
+        "T5": 18
+      },
+      "rated_power": {
+        "T1": 0.6116,
+        "T4": 0.1202,
+        "T5": 0.4554
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T4": 0.0,
+        "T5": 0.0136
+      }
+    },
+    {
+      "id": "C0019",
+      "pin_requirement": 4,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T2": 14,
+        "T4": 16,
+        "T5": 17
+      },
+      "normal_processing_time": {
+        "T2": 14,
+        "T4": 16,
+        "T5": 16
+      },
+      "rated_power": {
+        "T2": 0.1838,
+        "T4": 0.0428,
+        "T5": 0.9332
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.0,
+        "T5": 0.5992
+      }
+    },
+    {
+      "id": "C0020",
+      "pin_requirement": 6,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T3",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 12,
+        "T2": 12,
+        "T3": 20,
+        "T5": 16
+      },
+      "normal_processing_time": {
+        "T1": 12,
+        "T2": 12,
+        "T3": 20,
+        "T5": 16
+      },
+      "rated_power": {
+        "T1": 0.0733,
+        "T2": 0.5616,
+        "T3": 0.5548,
+        "T5": 0.1308
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T3": 0.0,
+        "T5": 0.0
+      }
+    },
+    {
+      "id": "C0021",
+      "pin_requirement": 8,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T1",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 15,
+        "T4": 14,
+        "T5": 14
+      },
+      "normal_processing_time": {
+        "T1": 15,
+        "T4": 13,
+        "T5": 14
+      },
+      "rated_power": {
+        "T1": 0.956,
+        "T4": 0.8602,
+        "T5": 0.0983
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T4": 0.4804,
+        "T5": 0.0
+      }
+    },
+    {
+      "id": "C0022",
+      "pin_requirement": 5,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T2",
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 10,
+        "T3": 11,
+        "T5": 13,
+        "T6": 14
+      },
+      "normal_processing_time": {
+        "T2": 10,
+        "T3": 10,
+        "T5": 13,
+        "T6": 14
+      },
+      "rated_power": {
+        "T2": 0.203,
+        "T3": 0.9886,
+        "T5": 0.1395,
+        "T6": 0.4777
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T3": 0.345,
+        "T5": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0023",
+      "pin_requirement": 3,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "processing_time": {
+        "T1": 16,
+        "T2": 11,
+        "T3": 21,
+        "T4": 16
+      },
+      "normal_processing_time": {
+        "T1": 16,
+        "T2": 10,
+        "T3": 20,
+        "T4": 15
+      },
+      "rated_power": {
+        "T1": 0.1882,
+        "T2": 0.987,
+        "T3": 0.8186,
+        "T4": 0.7532
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.3203,
+        "T3": 0.1367,
+        "T4": 0.3492
+      }
+    },
+    {
+      "id": "C0024",
+      "pin_requirement": 8,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 16,
+        "T4": 12,
+        "T5": 11,
+        "T6": 13
+      },
+      "normal_processing_time": {
+        "T2": 16,
+        "T4": 11,
+        "T5": 11,
+        "T6": 12
+      },
+      "rated_power": {
+        "T2": 0.3172,
+        "T4": 0.9513,
+        "T5": 0.094,
+        "T6": 0.944
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.592,
+        "T5": 0.0,
+        "T6": 0.1097
+      }
+    },
+    {
+      "id": "C0025",
+      "pin_requirement": 8,
+      "power_requirement": 6,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 16,
+        "T2": 15,
+        "T5": 20,
+        "T6": 15
+      },
+      "normal_processing_time": {
+        "T1": 16,
+        "T2": 15,
+        "T5": 19,
+        "T6": 15
+      },
+      "rated_power": {
+        "T1": 0.6228,
+        "T2": 0.3914,
+        "T5": 0.7216,
+        "T6": 0.4526
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T5": 0.3399,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0026",
+      "pin_requirement": 2,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T2": 11,
+        "T3": 21,
+        "T4": 13,
+        "T5": 15
+      },
+      "normal_processing_time": {
+        "T2": 11,
+        "T3": 20,
+        "T4": 12,
+        "T5": 15
+      },
+      "rated_power": {
+        "T2": 0.1763,
+        "T3": 0.8675,
+        "T4": 0.6474,
+        "T5": 0.199
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T3": 0.1966,
+        "T4": 0.2195,
+        "T5": 0.0
+      }
+    },
+    {
+      "id": "C0027",
+      "pin_requirement": 3,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T3": 20,
+        "T5": 13,
+        "T6": 14
+      },
+      "normal_processing_time": {
+        "T3": 19,
+        "T5": 13,
+        "T6": 13
+      },
+      "rated_power": {
+        "T3": 0.9332,
+        "T5": 0.0536,
+        "T6": 0.9655
+      },
+      "power_delay": {
+        "T3": 0.2771,
+        "T5": 0.0,
+        "T6": 0.1361
+      }
+    },
+    {
+      "id": "C0028",
+      "pin_requirement": 2,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "processing_time": {
+        "T1": 10,
+        "T2": 14,
+        "T4": 12
+      },
+      "normal_processing_time": {
+        "T1": 10,
+        "T2": 14,
+        "T4": 11
+      },
+      "rated_power": {
+        "T1": 0.4605,
+        "T2": 0.5663,
+        "T4": 0.5315
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T4": 0.0775
+      }
+    },
+    {
+      "id": "C0029",
+      "pin_requirement": 6,
+      "power_requirement": 6,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "processing_time": {
+        "T1": 18,
+        "T2": 13,
+        "T3": 11
+      },
+      "normal_processing_time": {
+        "T1": 18,
+        "T2": 13,
+        "T3": 11
+      },
+      "rated_power": {
+        "T1": 0.0167,
+        "T2": 0.2099,
+        "T3": 0.1507
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T3": 0.0
+      }
+    },
+    {
+      "id": "C0030",
+      "pin_requirement": 7,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T1",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 18,
+        "T4": 12,
+        "T6": 11
+      },
+      "normal_processing_time": {
+        "T1": 18,
+        "T4": 11,
+        "T6": 10
+      },
+      "rated_power": {
+        "T1": 0.5034,
+        "T4": 0.5715,
+        "T6": 0.897
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T4": 0.1265,
+        "T6": 0.0521
+      }
+    },
+    {
+      "id": "C0031",
+      "pin_requirement": 8,
+      "power_requirement": 2,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 19,
+        "T4": 18,
+        "T6": 10
+      },
+      "normal_processing_time": {
+        "T2": 19,
+        "T4": 18,
+        "T6": 10
+      },
+      "rated_power": {
+        "T2": 0.5548,
+        "T4": 0.2788,
+        "T6": 0.5645
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0032",
+      "pin_requirement": 2,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T2": 15,
+        "T4": 16,
+        "T5": 16
+      },
+      "normal_processing_time": {
+        "T2": 15,
+        "T4": 16,
+        "T5": 16
+      },
+      "rated_power": {
+        "T2": 0.6949,
+        "T4": 0.079,
+        "T5": 0.0473
+      },
+      "power_delay": {
+        "T2": 0.0,
+        "T4": 0.0,
+        "T5": 0.0
+      }
+    },
+    {
+      "id": "C0033",
+      "pin_requirement": 4,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 13,
+        "T2": 20,
+        "T4": 16,
+        "T6": 19
+      },
+      "normal_processing_time": {
+        "T1": 13,
+        "T2": 20,
+        "T4": 15,
+        "T6": 19
+      },
+      "rated_power": {
+        "T1": 0.1361,
+        "T2": 0.3182,
+        "T4": 0.5097,
+        "T6": 0.8053
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T4": 0.0507,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0034",
+      "pin_requirement": 8,
+      "power_requirement": 2,
+      "eligible_testers": [
+        "T2",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 18,
+        "T4": 12,
+        "T5": 17,
+        "T6": 11
+      },
+      "normal_processing_time": {
+        "T2": 17,
+        "T4": 11,
+        "T5": 17,
+        "T6": 11
+      },
+      "rated_power": {
+        "T2": 0.9723,
+        "T4": 0.7857,
+        "T5": 0.1667,
+        "T6": 0.4569
+      },
+      "power_delay": {
+        "T2": 0.3023,
+        "T4": 0.389,
+        "T5": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0035",
+      "pin_requirement": 4,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 12,
+        "T2": 10,
+        "T6": 17
+      },
+      "normal_processing_time": {
+        "T1": 12,
+        "T2": 10,
+        "T6": 17
+      },
+      "rated_power": {
+        "T1": 0.7071,
+        "T2": 0.0775,
+        "T6": 0.6602
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0036",
+      "pin_requirement": 7,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T1": 18,
+        "T2": 16,
+        "T4": 12,
+        "T6": 17
+      },
+      "normal_processing_time": {
+        "T1": 18,
+        "T2": 16,
+        "T4": 11,
+        "T6": 17
+      },
+      "rated_power": {
+        "T1": 0.153,
+        "T2": 0.6976,
+        "T4": 0.8019,
+        "T6": 0.3025
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0,
+        "T4": 0.4089,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0037",
+      "pin_requirement": 2,
+      "power_requirement": 5,
+      "eligible_testers": [
+        "T2",
+        "T3",
+        "T4",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 11,
+        "T3": 18,
+        "T4": 18,
+        "T6": 10
+      },
+      "normal_processing_time": {
+        "T2": 10,
+        "T3": 17,
+        "T4": 17,
+        "T6": 10
+      },
+      "rated_power": {
+        "T2": 0.7466,
+        "T3": 0.9332,
+        "T4": 0.7235,
+        "T6": 0.116
+      },
+      "power_delay": {
+        "T2": 0.0256,
+        "T3": 0.2771,
+        "T4": 0.3128,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0038",
+      "pin_requirement": 4,
+      "power_requirement": 1,
+      "eligible_testers": [
+        "T2",
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "processing_time": {
+        "T2": 13,
+        "T3": 17,
+        "T5": 14,
+        "T6": 15
+      },
+      "normal_processing_time": {
+        "T2": 12,
+        "T3": 17,
+        "T5": 14,
+        "T6": 15
+      },
+      "rated_power": {
+        "T2": 0.9782,
+        "T3": 0.4421,
+        "T5": 0.1653,
+        "T6": 0.3751
+      },
+      "power_delay": {
+        "T2": 0.3095,
+        "T3": 0.0,
+        "T5": 0.0,
+        "T6": 0.0
+      }
+    },
+    {
+      "id": "C0039",
+      "pin_requirement": 2,
+      "power_requirement": 4,
+      "eligible_testers": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "processing_time": {
+        "T3": 14,
+        "T4": 17,
+        "T5": 15
+      },
+      "normal_processing_time": {
+        "T3": 13,
+        "T4": 16,
+        "T5": 14
+      },
+      "rated_power": {
+        "T3": 0.7082,
+        "T4": 0.7364,
+        "T5": 0.6717
+      },
+      "power_delay": {
+        "T3": 0.0013,
+        "T4": 0.3286,
+        "T5": 0.2787
+      }
+    },
+    {
+      "id": "C0040",
+      "pin_requirement": 6,
+      "power_requirement": 3,
+      "eligible_testers": [
+        "T1",
+        "T2",
+        "T5"
+      ],
+      "processing_time": {
+        "T1": 20,
+        "T2": 18,
+        "T5": 16
+      },
+      "normal_processing_time": {
+        "T1": 20,
+        "T2": 17,
+        "T5": 16
+      },
+      "rated_power": {
+        "T1": 0.8577,
+        "T2": 0.7772,
+        "T5": 0.2797
+      },
+      "power_delay": {
+        "T1": 0.0,
+        "T2": 0.0631,
+        "T5": 0.0
+      }
+    }
+  ],
+  "incompatible_pairs": [
+    [
+      "C0003",
+      "C0005"
+    ],
+    [
+      "C0007",
+      "C0011"
+    ],
+    [
+      "C0007",
+      "C0020"
+    ],
+    [
+      "C0007",
+      "C0038"
+    ],
+    [
+      "C0009",
+      "C0011"
+    ],
+    [
+      "C0009",
+      "C0029"
+    ],
+    [
+      "C0012",
+      "C0018"
+    ],
+    [
+      "C0012",
+      "C0022"
+    ],
+    [
+      "C0012",
+      "C0034"
+    ],
+    [
+      "C0014",
+      "C0016"
+    ],
+    [
+      "C0015",
+      "C0020"
+    ],
+    [
+      "C0015",
+      "C0036"
+    ],
+    [
+      "C0015",
+      "C0037"
+    ],
+    [
+      "C0019",
+      "C0033"
+    ],
+    [
+      "C0023",
+      "C0035"
+    ],
+    [
+      "C0024",
+      "C0038"
+    ],
+    [
+      "C0025",
+      "C0030"
+    ],
+    [
+      "C0027",
+      "C0031"
+    ],
+    [
+      "C0034",
+      "C0037"
+    ]
+  ]
+}
